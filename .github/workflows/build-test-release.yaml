@@ -41,7 +41,7 @@ jobs:
       attestations: write   # Build provenance attestations
     # Pinned to the python-workflows release commit
     # yamllint disable-line rule:line-length
-    uses: lfreleng-actions/python-workflows/.github/workflows/build-test-release.yaml@78f5740d307c8ccaa57673e13d4ec4ad619a34e3  # v0.8.3
+    uses: lfreleng-actions/python-workflows/.github/workflows/build-test-release.yaml@38afcb6376322b18cba0940bda12cc0a8e6c3a16  # v0.8.6
     with:
       audit_ignore_vulns: 'GHSA-58qw-9mgm-455v'
       audit_permit_fail: ${{ vars.NO_BLOCK_AUDIT_FAIL == 'true' }}
